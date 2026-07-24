@@ -1,6 +1,18 @@
 # Production Line Part Counter with OEE Dashboard
 This production system counts products moving on a conveyer belt, calculates the production rate, displays pertinent information on an LCD screen, and alerts the operator when the production target is reached. It combines sensors, timing, data logging, a user interface, and key industrial automation concepts connected to an Arduino R3.
 
+## Project Structure
+This project is organized into modules where each .cpp file handles only one specific task. ProductionCounter.ino then ties all the modules together.
+
+ProductionCounter/
+|-- ProductionCounter.ino    // Main program
+|-- Config.h                 // Constants and pin definitions
+|-- Sensor.cpp               // Ultrasonic sensor functions
+|-- Display.cpp              // LCD display functions
+|-- RTC.cpp                  // Real-time clock functions
+|-- Logger.cpp               // Productionn calculations and logging
+|-- Buzzer.cpp               // Buzzer and alarm functions
+
 ## Future Enhancements
 This project can be made closer to a commercial manufacturing execution system (MES) by adding the following features:
 1. Barcode/QR code scanning for work orders
