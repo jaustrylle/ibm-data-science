@@ -1,4 +1,5 @@
 #include "Config.h"
+#include "Logger.h"
 
 float productionRate(int count, unsigned long startMillis) {
 
