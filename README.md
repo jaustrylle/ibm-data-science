@@ -5,12 +5,19 @@ This production system counts products moving on a conveyer belt, calculates the
 This project is organized into modules where each .cpp file handles only one specific task. ProductionCounter.ino then ties all the modules together.
 
 ProductionCounter/
+<br>
 |-- ProductionCounter.ino    // Main program
+<br>
 |-- Config.h                 // Constants and pin definitions
+<br>
 |-- Sensor.cpp               // Ultrasonic sensor functions
+<br>
 |-- Display.cpp              // LCD display functions
+<br>
 |-- RTC.cpp                  // Real-time clock functions
+<br>
 |-- Logger.cpp               // Productionn calculations and logging
+<br>
 |-- Buzzer.cpp               // Buzzer and alarm functions
 
 ## Future Enhancements
