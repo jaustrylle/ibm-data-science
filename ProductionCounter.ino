@@ -1,27 +1,15 @@
 #include "Config.h"
-
-// Function prototypes
-void initSensor();
-bool productDetected();
-
-void initDisplay();
-void showData(int,float);
-
-void initRTC();
-
-float productionRate(int,unsigned long);
-
-void initOutputs();
-void runningStatus();
-void targetReached();
+#include "Sensor.h"
+#include "Display.h"
+#include "RTC.h"
+#include "Logger.h"
+#include "Buzzer.h"
 
 int count = 0;
 bool lastState = false;
-
 unsigned long startTime;
 
 void setup() {
-
     Serial.begin(9600);
 
     initSensor();
@@ -33,33 +21,22 @@ void setup() {
 }
 
 void loop() {
-
     bool detected = productDetected();
 
-    if(detected && !lastState){
-
+    if (detected && !lastState) {
         count++;
 
-        float rate = productionRate(count,startTime);
+        float rate = productionRate(count, startTime);
 
-        showData(count,rate);
+        showData(count, rate);
+        logProduction(count, rate);
 
-        Serial.print("Count = ");
-        Serial.println(count);
-
-        if(count >= TARGET_COUNT){
-
+        if (count >= TARGET_COUNT)
             targetReached();
-
-        }
-        else{
-
+        else
             runningStatus();
-
-        }
     }
 
     lastState = detected;
-
     delay(100);
 }
