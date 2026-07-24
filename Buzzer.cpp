@@ -1,4 +1,5 @@
 #include "Config.h"
+#include "Buzzer.h"
 
 void initOutputs() {
 
