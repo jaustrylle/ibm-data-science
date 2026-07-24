@@ -6,19 +6,19 @@ This project is organized into modules where each .cpp file handles only one spe
 
 ProductionCounter/
 <br>
-|-- ProductionCounter.ino    // Main program
+|-- ProductionCounter.ino &emsp; // Main program
 <br>
-|-- Config.h                 // Constants and pin definitions
+|-- Config.h &emsp; // Constants and pin definitions
 <br>
-|-- Sensor.cpp               // Ultrasonic sensor functions
+|-- Sensor.cpp &emsp; // Ultrasonic sensor functions
 <br>
-|-- Display.cpp              // LCD display functions
+|-- Display.cpp &emsp; // LCD display functions
 <br>
-|-- RTC.cpp                  // Real-time clock functions
+|-- RTC.cpp &emsp; // Real-time clock functions
 <br>
-|-- Logger.cpp               // Productionn calculations and logging
+|-- Logger.cpp &emsp; // Productionn calculations and logging
 <br>
-|-- Buzzer.cpp               // Buzzer and alarm functions
+|-- Buzzer.cpp &emsp; // Buzzer and alarm functions
 
 ## Future Enhancements
 This project can be made closer to a commercial manufacturing execution system (MES) by adding the following features:
